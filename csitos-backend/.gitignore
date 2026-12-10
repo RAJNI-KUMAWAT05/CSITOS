@@ -1,0 +1,13 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Spring Boot configuration containing secrets
+**/application.properties
+**/application-local.properties
+
+# Build files
+**/target/
+**/node_modules/
+**/dist/

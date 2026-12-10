@@ -1,0 +1,13 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Sensitive Spring configuration
+**/src/main/resources/application.properties
+**/application-local.properties
+
+# Build files
+**/target/
+**/node_modules/
+**/dist/

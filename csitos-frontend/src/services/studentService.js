@@ -1,0 +1,2 @@
+import {api} from './api'
+export const studentService={getMyProfile:async()=>(await api.get('/api/students/me')).data,list:async()=>(await api.get('/api/students')).data,get:async id=>(await api.get(`/api/students/${id}`)).data,create:async d=>(await api.post('/api/students',d)).data,update:async(id,d)=>(await api.put(`/api/students/${id}`,d)).data,remove:async id=>api.delete(`/api/students/${id}`)}

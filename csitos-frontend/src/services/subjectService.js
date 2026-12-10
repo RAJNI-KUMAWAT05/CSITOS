@@ -1,0 +1,2 @@
+import {api} from './api'
+export const subjectService={list:async()=>(await api.get('/api/subjects')).data,get:async id=>(await api.get(`/api/subjects/${id}`)).data,create:async d=>(await api.post('/api/subjects',d)).data,update:async(id,d)=>(await api.put(`/api/subjects/${id}`,d)).data,remove:async id=>api.delete(`/api/subjects/${id}`),status:async(id,active)=>(await api.patch(`/api/subjects/${id}/status`,{active})).data,bySemester:async(n,active=false)=>(await api.get(`/api/subjects/semester/${n}${active?'/active':''}`)).data}

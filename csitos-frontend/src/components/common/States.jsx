@@ -1,0 +1,4 @@
+import {AlertCircle,Inbox,RefreshCw} from 'lucide-react'
+export function Loading(){return <div className="flex items-center justify-center gap-3 p-12 text-slate-500"><span className="spinner"/>Loading data…</div>}
+export function Empty({title='No records yet',detail='When data is available, it will appear here.'}){return <div className="py-14 text-center"><Inbox className="mx-auto mb-3 text-slate-300" size={34}/><p className="font-semibold text-slate-700">{title}</p><p className="mt-1 text-sm muted">{detail}</p></div>}
+export function ErrorState({error,retry}){return <div className="m-5 rounded-xl border border-red-100 bg-red-50 p-5 text-red-800"><div className="flex items-center gap-2 font-semibold"><AlertCircle size={18}/>Could not load this information</div><p className="mt-2 text-sm">{error}</p>{retry&&<button className="btn btn-quiet mt-3" onClick={retry}><RefreshCw size={15}/> Try again</button>}</div>}

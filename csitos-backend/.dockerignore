@@ -1,0 +1,11 @@
+target/
+.mvn-user/
+.m2/
+.git/
+.gitignore
+.env
+.env.*
+*.log
+startup-log.txt
+.vscode/
+.idea/

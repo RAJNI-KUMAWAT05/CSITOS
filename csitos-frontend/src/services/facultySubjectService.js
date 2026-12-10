@@ -1,0 +1,2 @@
+import {api} from './api'
+export const facultySubjectService={list:async()=>(await api.get('/api/faculty-subjects')).data,mine:async()=>(await api.get('/api/faculty-subjects/me')).data,byFaculty:async id=>(await api.get(`/api/faculty-subjects/faculty/${id}`)).data,bySubject:async id=>(await api.get(`/api/faculty-subjects/subject/${id}`)).data,byYear:async y=>(await api.get(`/api/faculty-subjects/academic-year/${encodeURIComponent(y)}`)).data,create:async d=>(await api.post('/api/faculty-subjects',d)).data,remove:async id=>api.delete(`/api/faculty-subjects/${id}`)}

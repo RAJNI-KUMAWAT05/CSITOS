@@ -1,0 +1,3 @@
+package com.csitos.classroom.dto;
+import com.csitos.classroom.entity.StudentClassAssignment;
+public record ClassStudentResponse(Long studentId,String enrollmentNumber,String fullName,String email,String phoneNumber,Integer semester,String academicYear,String className,String facultyName){ public ClassStudentResponse(StudentClassAssignment a){this(a.getStudent().getId(),a.getStudent().getEnrollmentNumber(),a.getStudent().getUser().getFullName(),a.getStudent().getUser().getEmail(),a.getStudent().getPhoneNumber(),a.getStudent().getSemester(),a.getAcademicYear(),a.getClassSection().getClassName(),a.getClassSection().getFacultyInCharge()==null?null:a.getClassSection().getFacultyInCharge().getUser().getFullName());} }
