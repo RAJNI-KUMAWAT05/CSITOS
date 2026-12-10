@@ -24,13 +24,12 @@ import NotificationBell from '../NotificationBell'
 const nav = {
   ADMIN: [
     ['Dashboard', '/admin/dashboard', LayoutDashboard],
-    ['Academic Overview', '/academic-overview', History],
     ['Class & Student Management', '/classes', GraduationCap],
     ['Students', '/students', GraduationCap],
     ['Faculty', '/faculty', Users],
     ['Subjects', '/subjects', BookOpen],
-    ['Facultyâ€“Subject Assignments', '/faculty-subjects', Layers],
-    ['Studentâ€“Semester Assignments', '/student-semesters', History],
+    ['Faculty-Subject Assignments', '/faculty-subjects', Layers],
+    ['Students-Semester Assignments', '/student-semesters', History],
     ['Timetable & Labs', '/timetable', CalendarClock],
     ['Lab Availability', '/labs', CalendarClock],
     ['Timetable Upload', '/timetable-upload', CalendarClock],
